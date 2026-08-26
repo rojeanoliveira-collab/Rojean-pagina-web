@@ -68,8 +68,14 @@ img {
   <button>��<span>0</span></butto>
  
     </div>
-</main>
 
+<main>
+<img src="imagem-blog.png"
+alt="Logotipo conceitual de tecnologia e educacao: um livro aberto de onde emerge um cérebro digital brilhante, cercado por ícones de Wi-Fi, circuitos e lâmpada de ideia. Cores em tons de azul e branco.">
+
+<
+</div>
+</main>
 </body>
 </script>
     const botao = document.querySelectorAll("button");
@@ -80,6 +86,10 @@ botoes.forEach(function(botao) {
         console.log("fui clicado");
         let texto = botao.querySelector("span");
         texto.textContent++;
+        curtiu = true;else 
+      } else {
+        texto.textContent--;
+        curtiu = false;
     }
 });
 </script>
